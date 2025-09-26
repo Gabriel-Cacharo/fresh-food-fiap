@@ -1,0 +1,90 @@
+.navigation {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background-color: hsl(0 0% 100% / 0.95);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid hsl(120 20% 90%);
+  z-index: 50;
+}
+
+.navigation-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.navigation-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.navigation-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.navigation-logo > div {
+  background: linear-gradient(135deg, hsl(142 76% 36%), hsl(142 76% 45%));
+  padding: 0.5rem;
+  border-radius: 0.5rem;
+}
+
+.navigation-logo-icon {
+  width: 1.5rem;
+  height: 1.5rem;
+  color: white;
+}
+
+.navigation-brand {
+  font-size: 1.25rem;
+  font-weight: bold;
+  color: hsl(142 76% 36%);
+}
+
+.navigation-menu {
+  display: none;
+  align-items: center;
+  gap: 2rem;
+}
+
+.navigation-link {
+  color: hsl(125 15% 15%);
+  text-decoration: none;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.navigation-link:hover {
+  color: hsl(142 76% 36%);
+}
+
+.navigation-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.navigation-actions button {
+  padding: 0.5rem 1rem;
+  border-radius: 0.375rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  border: 1px solid hsl(142 76% 36%);
+  background-color: white;
+  color: hsl(142 76% 36%);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.navigation-actions button:first-child {
+  background-color: hsl(142 76% 36%);
+  color: white;
+}
+
+@media (min-width: 768px) {
+  .navigation-menu {
+    display: flex;
+  }
+}
