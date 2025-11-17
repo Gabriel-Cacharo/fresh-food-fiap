@@ -4,6 +4,8 @@ import "./index.css";
 import Ongs from "./pages/Ongs/Ongs";
 import { createBrowserRouter, RouterProvider } from "react-router-dom";
 import Home from "./pages/Home/App";
+import Restaurants from "./pages/Restaurants/Restaurants";
+import Producers from "./pages/Producers/Producers";
 
 const router = createBrowserRouter([
   {
@@ -13,6 +15,14 @@ const router = createBrowserRouter([
   {
     path: "/ongs",
     element: <Ongs />,
+  },
+  {
+    path: "/restaurants",
+    element: <Restaurants />,
+  },
+  {
+    path: "/producers",
+    element: <Producers />,
   },
 ]);
 

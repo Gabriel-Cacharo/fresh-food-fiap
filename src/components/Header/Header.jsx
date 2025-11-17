@@ -18,12 +18,12 @@ export default function Header() {
             {/* <a href="#como-funciona" className="navigation-link">
               Como funciona
             </a> */}
-            {/* <a href="#produtores" className="navigation-link">
+            <Link to="/producers" className="navigation-link">
               Produtores
-            </a>
-            <a href="#restaurantes" className="navigation-link">
+            </Link>
+            <Link to="/restaurants" className="navigation-link">
               Restaurantes
-            </a> */}
+            </Link>
             <Link to="/" className="navigation-link">
               Home
             </Link>
